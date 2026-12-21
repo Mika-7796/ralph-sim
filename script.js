@@ -1,4 +1,3 @@
-const button = document.getElementById("music");
-button.addEventListener("click", function() {
-
-});
+function Music() {
+    document.getElementById("text").innerHTML = ("LOL");
+}
