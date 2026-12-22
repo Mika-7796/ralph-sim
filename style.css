@@ -24,3 +24,29 @@ body {
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5); 
 
 }
+
+.happiness {
+    margin: 20px;
+}
+
+#happylevel {
+    width: 250px;
+    height: 20px;
+    border-radius: 1px;
+
+}
+
+#sad {
+    position: relative;
+    height: 50px
+
+
+}
+
+
+#happy {
+    position: relative;
+    height: 50px
+    
+
+}
