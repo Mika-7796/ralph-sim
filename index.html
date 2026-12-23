@@ -13,9 +13,10 @@
         <p>How can we improve our mental health?</p>
     </header>
     <div class="happiness">
+        <img id="sad" src="sad.png" alt="sad">        
+        <meter id="happylevel" min="0" low="20" high="80" max="100" value="30" optimum="100"></meter>
         <img id="happy" src="happy.png" alt="happy">
-        <meter id="happylevel" min="0" low="20" high="80" max="100" value="15" optimum="100"></meter>
-        <img id="sad" src="sad.png" alt="sad">
+
 
     </div>
     <section>
@@ -25,11 +26,32 @@
     </section>
     <div class="buttons">
         <button type="button" onclick="Music()">Music</button>
+        <button type="button" onclick="Scroll()">Scroll</button>
+        <button type="button" onclick="Walk()">Walk Outside</button>
+        <button type="button" onclick="Sleep()">Sleep</button>
+        <button type="button" onclick="Candy()">Eat Candy</button>
+        <button type="button" onclick="Exercise()">Exercise</button>
+        <button type="button" onclick="Read()">Read</button>
+        <button type="button" onclick="Socialize()">Socialize</button>
+        <button type="button" onclick="Journal()">Journal</button>
+        <button type="button" onclick="Create()">Create</button>
+
+
     </div>
     <div class="textbox">
         <p id="text">text here i think</p>
     </div>
-    
+
+    <div id="myModal" class="modal">
+
+    <!-- Modal content -->
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <p>Some text in the Modal..</p>
+    </div>
+
+    </div>
+
 
 </body>
 </html>
