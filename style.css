@@ -221,8 +221,10 @@ a {
 #textlevel {
 
     color: white;
-    font-weight: bold;
+    font-weight: 100;
     text-shadow: 0 10px 25px #000000;
+
+    
 
 }
 
@@ -230,7 +232,6 @@ a {
 
     position: absolute;
     text-align: center center;
-    left: 50%;
     margin: auto 0;
 
 }

@@ -5,6 +5,7 @@ var lose = new Audio("lose.mp3");
 var morph = new Audio("morph.mp3");
 
 
+    document.getElementById("textlevel").textContent = document.getElementById("happylevel").value + "%";
 
 let music = 1
 function Music() {
@@ -15,17 +16,15 @@ function Music() {
 
      if (music == 1) {
         
-    document.getElementById("text").innerHTML = ("Ralph puts on some music he really likes. He sings along and dances a bit. His happiness and sense of purpose increases!");
+    document.getElementById("text").innerHTML = ("Ralph puts on some music he really likes. He sings along and dances a bit. +5 happiness!");
     document.getElementById("happylevel").value += 5;
     music +=1;
-    headphone();
 
     } else if (music == 2) {
         
-    document.getElementById("text").innerHTML = ("Ralph puts on some music he really likes. He enjoys it!");
+    document.getElementById("text").innerHTML = ("Ralph puts on some music he really likes. +5 happiness!");
     document.getElementById("happylevel").value += 5;
     music +=1;
-    woohoo2();
 
 
     } else {
@@ -211,10 +210,11 @@ let no = 1;
 let lo = 1;
 let content = document.getElementById("content")
 let smalltext = document.getElementById("smalltext")
-
 console.log(hi);
 console.log(hi.value);
 function checkMeter() {
+    document.getElementById("textlevel").textContent = document.getElementById("happylevel").value + "%";
+
     if (hi.value >= 100 && no == 1) {
         modal.style.display = "block";
         content.textContent = "Ralph's happiness reached 100%!";
