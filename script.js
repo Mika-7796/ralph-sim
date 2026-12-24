@@ -16,15 +16,16 @@ function Music() {
      if (music == 1) {
         
     document.getElementById("text").innerHTML = ("Ralph puts on some music he really likes. He sings along and dances a bit. His happiness and sense of purpose increases!");
-    document.getElementById("happylevel").value += 10;
+    document.getElementById("happylevel").value += 5;
     music +=1;
-    woohoo2();
+    headphone();
 
     } else if (music == 2) {
         
     document.getElementById("text").innerHTML = ("Ralph puts on some music he really likes. He enjoys it!");
     document.getElementById("happylevel").value += 5;
     music +=1;
+    woohoo2();
 
 
     } else {
@@ -81,13 +82,27 @@ function Walk() {
     snd.play();
     snd.currentTime=0;
 }
+let sleep = 1
 function Sleep() {
+    if (sleep == 1) {
     document.getElementById("text").innerHTML = ("Ralph gets a good quality and quantity of sleep. He feels more ready to tackle whatever the day brings him. His stress decreases and his happiness increases.");
-    document.getElementById("happylevel").value += 10;
+    document.getElementById("happylevel").value += 5;
+    sleep += 1;
+    walk = 1;
+    music = 1;
+    run = 1;
+
+    } else {
+    document.getElementById("text").innerHTML = ("Ralph isn't sleepy.");
+
+
+    }
+
+
     checkMeter();
     snd.play();
     snd.currentTime=0;
-    walk = 1;
+
 }
 function Candy() {
     if (candy == 1) {
@@ -114,9 +129,27 @@ function Candy() {
     snd.currentTime=0;
 
 }
+let run = 1
 function Exercise() {
+
+    if (run == 1) {
+
+
     document.getElementById("text").innerHTML = ("Ralph excercises for an hour. His happiness, healthiness, and peace of mind increases!");
-    document.getElementById("happylevel").value += 20;
+    document.getElementById("happylevel").value += 10;
+    run += 1
+
+    } else if (run == 2) {
+    document.getElementById("text").innerHTML = ("Ralph excercises for another hour. It feels great, but he doesn't want to overdo it...");
+    document.getElementById("happylevel").value += 5;
+    run += 1
+    
+} else if (run >= 3) {
+    document.getElementById("text").innerHTML = ("The amount Ralph is exercising makes him feel sick and unhappy.");
+    document.getElementById("happylevel").value -= 5;
+    run += 1
+
+}
     checkMeter();
     snd.play();
     snd.currentTime=0;
@@ -163,7 +196,9 @@ function Isolate() {
 var modal = document.getElementById("myModal");
 var essay = document.getElementById("essay");
 
-
+setInterval(function() {
+    sleep = 1;
+}, 15 * 1000);
 
 
 var btn = document.getElementById("myBtn");
@@ -222,6 +257,12 @@ window.onclick = function(event) {
 
 function woohoo2() {
     document.getElementById("woohoo").style.opacity = "1";
+    morph.play();
+    morph.currentTime=0;
+}
+
+function headphone() {
+    document.getElementById("headphone").style.opacity = "1";
     morph.play();
     morph.currentTime=0;
 }
