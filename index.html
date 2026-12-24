@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     
-    <title>Ralph Simulator (How can we improve our mental health?)</title>
+    <title>Ralph Simulator</title>
 </head>
 <body>
     <header> 
         <h1>Ralph Simulator</h1>
-        <p>How can we improve our mental health?</p>
+        <p>How do our choices affect our mental health?</p>
     </header>
     <div class="happiness">
         <img id="sad" src="sad.png" alt="sad">        
@@ -41,7 +41,11 @@
     <div class="textbox">
         <p id="text">This is ralph. Click a few buttons and see what happens to his mental well-being!</p>
     </div>
-    <button id="myBtn">What's going on?</button>
+    <div class="bc">
+
+    <button id="myBtn">Learn More</button>
+
+    </div>
 
     <div id="myModal" class="modal">
 
@@ -51,7 +55,8 @@
     </div>
 
     </div>
-
+    
+    <audio autoplay loop src="birds.mp3"></audio>
 
 
     <div id="essay" class="modal">
@@ -60,11 +65,15 @@
     <div class="essay-content">
         <h1>What exactly is going on here?</h1>
         <p>Think of your mental health like a bucket. As time goes on, it "fills" because of stressors, negative experiences, and bad habits.</p>
+        <img src="b1.png" id="char" alt="bucket">
         <p>Without draining it, the bucket overfills and spills, becoming to much to handle.</p>
+        <img src="b2.png" id="char" alt="bucket spilling">
         <p>That's why we try and do things to "drain" it, called coping strategies. However, the problem arises when some of the things used to drain the bucket directly route back into the the top of the bucket.</p>
+        <img src="b4.png" id="char" alt="bucket with 2 outputs">   
         <p>Just as every button you could click to change ralph's happiness meter, healthy and harmful coping strategies can be hard to distinguish.</p>
-        <p>However, you may notice a clear difference in Ralph after clicking each one: the unhealthy ones seem to help at first, but over time become harmful. Therefore, by focusing on the longterm effects rather than the immiade results of a strategy, we can identify its usefulness and better control our well-beings. For example, isolation can be comfortable in the moment, but overtime, it can lead to lonieliness.</p>
-        <p>Ralph Simulator is meant to illustrate helpful and hurtful coping skills along with their effect on mental health. </p>
+        <img src="b5.png" id="char" alt="Ralph (jk its the output bucket with question marks over the faucets)">
+        <p>However, you may notice a clear difference in Ralph after clicking each one: the unhealthy ones seem to help at first, but over time become harmful. Therefore, by focusing on the longterm effects rather than the immiade results of a strategy, we can identify its usefulness and better control our well-beings. </p>
+        <b>Ralph Simulator is meant to illustrate helpful and hurtful coping skills along with their effect on mental health with the intent of helping others in their own health journeys. </b>
         <p>However, it's important to remember that improving one's mental health is an individualized process. What works for some people may not work for others.</p>
         <p>I hope this simulator can help you take note of how different choices can affect your mental health, and that it can help you better recognize whether a choice helps or hurts you in the long run!</p>
         <p>Mental health is important! Thank you for playing.</p>
