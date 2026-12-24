@@ -1,6 +1,10 @@
 
 var snd = new Audio("click.mp3");
 var win = new Audio("win.mp3");
+var lose = new Audio("lose.mp3");
+var morph = new Audio("morph.mp3");
+
+
 
 let music = 1
 function Music() {
@@ -14,7 +18,7 @@ function Music() {
     document.getElementById("text").innerHTML = ("Ralph puts on some music he really likes. He sings along and dances a bit. His happiness and sense of purpose increases!");
     document.getElementById("happylevel").value += 10;
     music +=1;
-
+    woohoo2();
 
     } else if (music == 2) {
         
@@ -34,16 +38,45 @@ function Music() {
     checkMeter();
 
 }
+let scroll = 1
 function Scroll() {
-    document.getElementById("text").innerHTML = ("Ralph scrolls for a couple hours. At first, he did it to increase his happiness, but now it's more of a distraction from the world and his own boredom. His happiness and sense of purpose decreases.");
-    document.getElementById("happylevel").value -= 10;
-    checkMeter();
+
     snd.play();
     snd.currentTime=0;
+
+
+         if (scroll == 1) {
+        
+    document.getElementById("text").innerHTML = ("Ralph scrolls for one hour. It's really fun! But it's really hard for him to focus on other things now..");
+    document.getElementById("happylevel").value += 5;
+    scroll +=1;
+
+    } else {
+
+    document.getElementById("text").innerHTML = ("Ralph scrolls for a couple hours. It's a good distraction, but his sense of purpose decreases.");
+    document.getElementById("happylevel").value -= 15;
+
+    }
+
+    checkMeter();
 }
+let walk = 1
 function Walk() {
+             if (walk == 1 || walk == 2) {
+
     document.getElementById("text").innerHTML = ("Ralph goes outside for a walk. Without anything to distract him, he thinks about what's stressing him, clearing his mind. His stress decreases and his happiness increases.");
     document.getElementById("happylevel").value += 10;
+
+    walk +=1;
+
+    } else {
+
+    document.getElementById("text").innerHTML = ("Ralph is too tired to walk.");
+
+    }
+
+    checkMeter();
+
     checkMeter();
     snd.play();
     snd.currentTime=0;
@@ -54,6 +87,7 @@ function Sleep() {
     checkMeter();
     snd.play();
     snd.currentTime=0;
+    walk = 1;
 }
 function Candy() {
     if (candy == 1) {
@@ -116,6 +150,14 @@ function Create() {
     snd.currentTime=0;
 }
 
+function Isolate() {
+    document.getElementById("text").innerHTML = ("Ralph locks himself in his room all day. He feels very lonely.");
+    document.getElementById("happylevel").value -= 20;
+    checkMeter();
+    snd.play();
+    snd.currentTime=0;
+}
+
 
 // Get the modal
 var modal = document.getElementById("myModal");
@@ -130,15 +172,34 @@ var btn = document.getElementById("myBtn");
 let candy = 1;
 console.log(candy);
 let hi = document.getElementById("happylevel");
+let no = 1;
+let lo = 1;
+let content = document.getElementById("content")
+let smalltext = document.getElementById("smalltext")
+
 console.log(hi);
 console.log(hi.value);
 function checkMeter() {
-    if (hi.value >= 100) {
+    if (hi.value >= 100 && no == 1) {
         modal.style.display = "block";
-        console.log("MODAL BROUGHT UP")
+        content.textContent = "Ralph's happiness reached 100%!";
+        smalltext.textContent = "Great job! Continue playing to find out how else you can affect Ralph.";
         win.play();
         win.currentTime=0;
+        no = 2;
+        lo = 1;
     }
+
+    if (hi.value <= 0 && lo == 1) {
+        modal.style.display = "block";
+        content.textContent = "Ralph's happiness reached 0%...";
+        smalltext.textContent = "Try again!";
+        lose.play();
+        lose.currentTime=0;
+        lo = 2;
+
+    }
+
 
 
 }
@@ -155,8 +216,19 @@ window.onclick = function(event) {
   if (event.target == essay) {
     essay.style.display = "none";
 }
-    else if (event.target == modal) {
-    modal.style.display = "none";
+
 }
 
+
+function woohoo2() {
+    document.getElementById("woohoo").style.opacity = "1";
+    morph.play();
+    morph.currentTime=0;
+}
+
+var span = document.getElementsByClassName("close")[0];
+
+
+span.onclick = function() {
+  modal.style.display = "none";
 }

@@ -70,7 +70,7 @@ footer {
     width: 250px;
     height: 20px;
     border-radius: 1px;
-    
+
 
 
 }
@@ -110,7 +110,7 @@ footer {
   margin: 15% auto; /* 15% from the top and centered */
   padding: 20px;
   border: 1px solid #888;
-  width: 80%; /* Could be more or less, depending on screen size */
+  width: 30%; /* Could be more or less, depending on screen size */
 }
 
 /* The Close Button */
@@ -183,9 +183,23 @@ a {
     position: absolute;
     left: 40%;
     right: 40%;
-    bottom: 2%;
+    bottom: 1%;
     margin: 0 auto;
 
+
+}
+
+
+
+#woohoo {
+
+    position: absolute;
+    left: 20%;
+    top: 20%;
+    height: 200px;
+    width: 200px;
+    opacity: 0;
+    transition: opacity 1s ease;
 
 }
 
