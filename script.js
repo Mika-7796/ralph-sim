@@ -83,6 +83,7 @@ function Create() {
 
 // Get the modal
 var modal = document.getElementById("myModal");
+var essay = document.getElementById("essay");
 
 
 
@@ -93,6 +94,13 @@ window.onclick = function(event) {
   }
 }
 
+window.onclick = function(event) {
+  if (event.target == essay) {
+    essay.style.display = "none";
+  }
+}
+
+var btn = document.getElementById("myBtn");
 
 
 let candy = 1;
@@ -107,4 +115,18 @@ function checkMeter() {
     }
 
 
+}
+
+
+
+
+
+btn.onclick = function() {
+  essay.style.display = "block";
+}
+
+window.onclick = function(event) {
+  if (event.target == essay) {
+    essay.style.display = "none";
+  }
 }

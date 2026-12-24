@@ -50,7 +50,7 @@ footer {
     margin: 0 auto;
     font-size: 25px;
     field-sizing: content;
-
+    margin-bottom: 30px;
 }
 
 #text {
@@ -134,5 +134,45 @@ footer {
     padding-top: 2%;
     padding-bottom: 2%;
 
+
+}
+
+a {
+    font-size: 32px;
+    color: white;
+    font-weight: bold;
+    text-shadow: #000000;
+    text-shadow: 0px 0px 4px rgba(0,0,0,0.56);
+
+}
+
+
+
+
+.essay {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+/* Modal Content/Box */
+.essay-content {
+  background-color: #fefefe;
+  margin: 15% auto; /* 15% from the top and centered */
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%; /* Could be more or less, depending on screen size */
+}
+
+#myBtn {
+
+    font-size: 15px;
 
 }
