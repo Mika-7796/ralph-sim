@@ -28,7 +28,7 @@ function Music() {
 
     } else {
 
-    document.getElementById("text").innerHTML = ("Ralph is tired of listening to music... (no change)");
+    document.getElementById("text").innerHTML = ("Ralph is tired of listening to music... ");
     music += 1;
 
 
