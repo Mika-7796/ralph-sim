@@ -301,31 +301,28 @@ var btn = document.getElementById("myBtn");
 let candy = 1;
 console.log(candy);
 let hi = document.getElementById("happylevel");
-let no = 1;
-let lo = 1;
+
 let content = document.getElementById("content")
 let smalltext = document.getElementById("smalltext")
 console.log(hi);
 console.log(hi.value);
 function checkMeter() {
 
-    if (hi.value >= 100 && no == 1) {
+    if (hi.value >= 100) {
         modal.style.display = "block";
         content.textContent = "Ralph's happiness reached 100%!";
         smalltext.textContent = "Great job! Continue playing to find out how else you can affect Ralph.";
         win.play();
         win.currentTime=0;
-        no = 2;
-        lo = 1;
+
     }
 
-    if (hi.value <= 0 && lo == 1) {
+    if (hi.value <= 0) {
         modal.style.display = "block";
         content.textContent = "Ralph's happiness reached 0%...";
         smalltext.textContent = "Keep trying!";
         lose.play();
         lose.currentTime=0;
-        lo = 2;
 
     }
 
@@ -367,11 +364,13 @@ var naps = document.getElementsByClassName("oclose")[0];
 
 span.onclick = function() {
   modal.style.display = "none";
+    document.getElementById("happylevel").value = 30;
 
 }
 
 
 naps.onclick = function() {
   essay.style.display = "none";
+    document.getElementById("happylevel").value = 30;
 
 }
