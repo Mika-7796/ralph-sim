@@ -130,6 +130,23 @@ footer {
 
 
 
+.oclose {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.oclose:hover,
+.oclose:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+
+
+
 #char {
 
     height: 500px;

@@ -362,12 +362,16 @@ function headphone() {
 }
 
 var span = document.getElementsByClassName("close")[0];
+var naps = document.getElementsByClassName("oclose")[0];
 
 
 span.onclick = function() {
   modal.style.display = "none";
 
-
 }
 
 
+naps.onclick = function() {
+  essay.style.display = "none";
+
+}
