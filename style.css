@@ -180,10 +180,8 @@ a {
 }
 
 .bc {
-    position: absolute;
-    left: 40%;
-    right: 40%;
-    bottom: 1%;
+    position: relative;
+    padding-top: 1%;
     margin: 0 auto;
 
 
@@ -224,4 +222,100 @@ a {
     text-align: center center;
     margin: auto 0;
 
+}
+
+@media screen and (max-width: 600px) {
+
+    body {
+        min-height: 100vh;
+        height: auto;
+        background-size: cover;
+        background-position: center;
+        padding-bottom: 20px;
+    }
+
+    body header {
+        width: 90%;
+        max-width: 450px;
+        margin-top: 20px;
+    }
+
+    .textbox {
+        max-width: 85%;
+        width: 85%;
+        box-sizing: border-box;
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    #text {
+        padding-left: 3%;
+        padding-right: 3%;
+    }
+
+    #char {
+        height: auto;
+        max-height: 350px;
+        max-width: 90%;
+        object-fit: contain;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    #happylevel {
+        max-width: 80%;
+    }
+
+    #sad, #happy {
+        height: 40px;
+        max-width: 40%;
+        object-fit: contain;
+    }
+
+    .modal-content {
+        width: 85%;
+        box-sizing: border-box;
+        margin: 30% auto;
+    }
+
+    .essay-content {
+        width: 85%;
+        box-sizing: border-box;
+        margin: 20% auto;
+    }
+
+    a {
+        font-size: 24px;
+    }
+
+.bc {
+    position: relative;
+    padding-top: 15px;
+    margin: 0 auto;
+    width: 90%;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    text-align: center;
+}
+
+    #woohoo, #headphone {
+        width: 100px;
+        height: 100px;
+    }
+
+    #woohoo {
+        left: 5%;
+        top: 15%;
+    }
+
+    #headphone {
+        left: auto;
+        right: 5%;
+        top: 75%;
+    }
+
+    .buttons {
+        padding-bottom: 15px;
+    }
 }

@@ -83,8 +83,8 @@ function Walk() {
 let sleep = 1
 function Sleep() {
     if (sleep == 1) {
-    document.getElementById("text").innerHTML = ("Ralph gets a good quality and quantity of sleep. He feels more ready to tackle whatever the day brings him. His stress decreases and his happiness increases. (+5 happiness)");
-    document.getElementById("happylevel").value += 5;
+    document.getElementById("text").innerHTML = ("Ralph gets a good quality and quantity of sleep. He feels more ready to tackle whatever the day brings him. His stress decreases and his happiness increases. (+20 happiness)");
+    document.getElementById("happylevel").value += 20;
     sleep += 1;
     walk = 1;
     music = 1;
@@ -92,9 +92,10 @@ function Sleep() {
     social = 1;
     work = 1;
     jo = 1;
+    create = 1;
 
     } else {
-    document.getElementById("text").innerHTML = ("Ralph isn't sleepy. Wait 15 seconds.");
+    document.getElementById("text").innerHTML = ("Ralph isn't sleepy. Wait 1 minute.");
 
 
     }
@@ -209,10 +210,35 @@ function Journal() {
     snd.play();
     snd.currentTime=0;
 }
-
+let create = 1
 function Create() {
+
+    if (create == 1) {
     document.getElementById("text").innerHTML = ("Ralph draws a picture with crayons. He really likes it! (+10 happiness)");
     document.getElementById("happylevel").value += 10;
+    create += 1
+    } else if (create ==2) {
+    document.getElementById("text").innerHTML = ("Ralph takes a hundred photos of nature. He found it fun! (+5 happiness)");
+    document.getElementById("happylevel").value += 5;
+    create += 1
+
+    } else if (create == 3) {
+
+    document.getElementById("text").innerHTML = ("Ralph ran out of ideas :,)");
+        create += 1
+
+    } else if (create == 4) {
+
+    document.getElementById("text").innerHTML = ("Ralph tries making something despite a lack of inspiration. It fails miserably (-15 happiness)");
+    document.getElementById("happylevel").value -= 15;
+
+        
+
+
+    }
+
+
+
     checkMeter();
     snd.play();
     snd.currentTime=0;
@@ -237,11 +263,11 @@ function Gossip() {
 work = 1
 function Work() {
     if (work ==1) {
-    document.getElementById("text").innerHTML = ("Ralph does his job. He feels accomplished! +5 happiness.");
+    document.getElementById("text").innerHTML = ("Ralph does his job. He feels accomplished! (+5 happiness)");
     document.getElementById("happylevel").value += 5;
     work += 1
     } else if (work == 2) {
-    document.getElementById("text").innerHTML = ("Ralph feels burned out from all the work he's doing... -5 happiness.");
+    document.getElementById("text").innerHTML = ("Ralph feels burned out from all the work he's doing... (-5 happiness)");
     document.getElementById("happylevel").value -= 5;
 
     }
@@ -251,6 +277,13 @@ function Work() {
 }
 
 
+function StressEvent() {
+    document.getElementById("text").innerHTML = ("Something stressful happens to Ralph ),: (-20 happiness)");
+    document.getElementById("happylevel").value -= 20;
+    checkMeter();
+    snd.play();
+    snd.currentTime=0;
+}
 
 
 // Get the modal
@@ -259,7 +292,7 @@ var essay = document.getElementById("essay");
 
 setInterval(function() {
     sleep = 1;
-}, 15 * 1000);
+}, 60 * 1000);
 
 
 var btn = document.getElementById("myBtn");
